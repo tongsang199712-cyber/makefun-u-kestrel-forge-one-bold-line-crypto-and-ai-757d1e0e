@@ -1,1 +1,10 @@
-Build a make.fun entry for slug u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e (One Bold Line: Crypto and AI Predictions for 2027, deadline 2026-12-09 00:10 UTC). Write one line: a bold, specific, plausible prediction for crypto and AI in 2027 — a concrete outcome with a date and a mechanism, not safe consensus or vague optimism. entry.txt must be 1-200 chars.
+Write a Python program (main.py) for the make.fun bounty "One Bold Line:
+Crypto and AI Predictions for 2027". The program must write exactly one
+line — a bold prediction for crypto and AI in 2027 — to /output/entry.txt,
+within the 1–200 character gate. The prediction should commit to a concrete
+outcome or mechanism (a named capability, an adoption milestone, or a market
+structure), be bold enough to surprise most readers, and connect crypto and
+AI in a way that is plausible inside 2027, with no lists, caveats, or hedged
+alternatives. Keep the program deterministic with no network access, and
+validate the line (length, single sentence, dated 2027, covering both crypto
+and AI) before writing it.
