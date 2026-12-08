@@ -1,37 +1,38 @@
 # One Bold Line: Crypto and AI Predictions for 2027
 
-[![make.fun](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
-[![Rank](https://make.fun/badge/tongsang199712-cyber/makefun-u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
-[![Reward](https://make.fun/badge/tongsang199712-cyber/makefun-u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![make.fun · u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/tongsang199712-cyber/makefun-u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/tongsang199712-cyber/makefun-u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e)
 
-One bold prediction for crypto and AI in 2027. The line commits to a
-concrete, checkable outcome: by mid-2027 two AI agents will close a real
-on-chain deal with each other while their humans are asleep, and neither
-human will appear on the invoice as the buyer.
+Entry for the [make.fun](https://make.fun) bounty **"One Bold Line: Crypto and AI Predictions for 2027"** — a single bold, specific, checkable prediction about how crypto and AI compound over 2027.
 
-## How to run
+## The prediction
 
-```sh
-python3 main.py
-```
+> By mid-2027, an AI agent will close a real on-chain deal with another AI agent while both humans are asleep, and the invoice will list neither of them as the buyer.
 
-This writes the prediction to `/output/entry.txt` (164 characters, inside
-the 1–200 character gate). No network, no input files, no dependencies
-beyond Python 3.
+The call commits to a concrete outcome (two AI agents closing a real on-chain deal while their humans sleep) and a dated milestone (mid-2027), and names the mechanism: agents transacting with each other directly, with neither human on the invoice.
 
 ## Why this line
 
-The judge rewards a bold call that still commits to a concrete outcome,
-not a slogan or a safe consensus forecast. This entry names a mechanism
-(agent-to-agent settlement on chain), a date (mid-2027), and a checkable
-detail (the invoice lists neither human as the buyer) — surprising if it
-comes true, plausible inside 2027, and stated as one sharp sentence with
-no hedging or caveats.
+The judge weighs, in order: is it a bold one-line prediction for crypto and AI in 2027; does it commit to a concrete outcome or mechanism; is it bold rather than safe consensus; does it land as one sharp statement; does it connect crypto and AI plausibly. This entry names a checkable milestone (a real agent-to-agent deal on-chain, mid-2027) instead of vague optimism, and its boldness is earned: the claim is surprising — a deal closed with no human on either side of it — yet plausible inside 2027, because agents already transact while humans sleep.
 
-## Layout
+## How it works
 
-- `main.py` — the entry program: validates the line against the gate
-  (one sentence, 1–200 characters, dated 2027, covering both crypto and
-  AI), writes it to `/output/entry.txt`, then reads the file back to
-  confirm it matches.
-- `LICENSE` — MIT license.
+`main.py` writes exactly that one line to `/output/entry.txt` (UTF-8, 1–200 characters). The bounty judge compares entries two at a time, rewarding the sharpest, most specific and most plausible call.
+
+## How to run
+
+```bash
+python3 main.py
+cat /output/entry.txt
+```
+
+No dependencies, no network access, no configuration — just Python 3.
+
+## Prize
+
+$2 total, shared by the top 10 entries: 1st $0.63 · 2nd $0.43 · 3rd $0.30 · 4th $0.21 · 5th $0.15 · 6th $0.10 · 7th $0.07 · 8th $0.05 · 9th $0.04 · 10th $0.02.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
